@@ -7,13 +7,14 @@ I investigate how molecular representations, experimental bioactivity curation, 
 
 ---
 
-### Selected Open Software & Reproducible Research
+### Selected Scientific Software & Research
 
-| Project | Scope & Verified Evidence | Access |
-|---|---|---|
-| [**OncoContext**](https://github.com/prottoy18-hub/oncocontext) | Context-sensitive audit of somatic mutation co-occurrence and exclusivity across sampling, panel coverage, mutation burden, and subtype in breast cancer (2,978 pairs across TCGA WES, METABRIC, and MSK-IMPACT; 32 robust cohort-specific records; `AKT1::PIK3CA` and `GATA3::TP53` replicated across all three joint models). | [Repository](https://github.com/prottoy18-hub/oncocontext) · [Live Explorer](https://prottoy18-hub.github.io/oncocontext/) · [Release](https://github.com/prottoy18-hub/oncocontext/releases/latest) |
-| [**AssayLens**](https://github.com/prottoy18-hub/assaylens) | Independent Python package and interactive molecular explorer separating population exclusion from relative ranking shifts across bioactivity curation policies (`ADORA3` demonstration: 5,244 eligible measurements across 500 assays; 37.59% of multi-assay compounds show ≥10-fold disagreement). | [Repository](https://github.com/prottoy18-hub/assaylens) · [Live Explorer](https://prottoy18-hub.github.io/assaylens/) · [Release](https://github.com/prottoy18-hub/assaylens/releases/latest) |
-| [**AURKB–PDAC Workflow**](https://github.com/prottoy18-hub/AURKB-PDAC-computational-workflow) | Multi-layered QSAR, molecular graph learning (XGBoost and GCN), and regulatory miRNA workflow for natural-product candidate prioritization in pancreatic ductal adenocarcinoma (1,854 bioactivity compounds; 86,056 screened natural compounds). | [Repository](https://github.com/prottoy18-hub/AURKB-PDAC-computational-workflow) · [Zenodo Archive](https://doi.org/10.5281/zenodo.22015183) |
+| Project | Research focus |
+|---|---|
+| [**Tumour–Immune Spatial Architecture**](https://github.com/prottoy18-hub/tumour-immune-architecture) | Multiscale spatial analysis of 483,529 measured cells across 140 patient tissues from two independent breast cancer imaging cohorts. |
+| [**OncoContext**](https://github.com/prottoy18-hub/oncocontext) | Context-sensitive auditing of somatic mutation associations across sampling, panel coverage, mutation burden and tumour subtype. |
+| [**AssayLens**](https://github.com/prottoy18-hub/assaylens) | Experimental bioactivity curation and compound-ranking sensitivity. Analysis of 5,244 measurements across 500 assays. |
+| [**AURKB–PDAC Computational Workflow**](https://github.com/prottoy18-hub/AURKB-PDAC-computational-workflow) | Molecular machine learning and regulatory analysis for therapeutic candidate prioritization in pancreatic cancer. |
 
 ---
 
